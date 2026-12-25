@@ -2,172 +2,181 @@
 icon: lucide/rocket
 ---
 
-# Get started
+# Introdução ao XML
 
-For full documentation visit [zensical.org](https://zensical.org/docs/).
+Para consultar a documentação oficial e completa do XML, acesse o site do [W3C](https://www.w3.org/XML/).
 
-## Commands
+## Conceitos fundamentais
 
-* [`zensical new`][new] - Create a new project
-* [`zensical serve`][serve] - Start local web server
-* [`zensical build`][build] - Build your site
+- **O que é XML?** — Entenda o conceito e a finalidade do XML.
+- **Estrutura XML** — Conheça a organização de um documento XML.
+- **Elementos e atributos** — Aprenda a criar e organizar informações.
+- **Validação XML** — Entenda como verificar a estrutura de documentos.
 
-  [new]: https://zensical.org/docs/usage/new/
-  [serve]: https://zensical.org/docs/usage/preview/
-  [build]: https://zensical.org/docs/usage/build/
+[w3c]: https://www.w3.org/
+[xml]: https://www.w3.org/XML/
+[xml-spec]: https://www.w3.org/TR/xml/
 
-## Examples
+## Recursos e exemplos de XML
 
-### Admonitions
-
-> Go to [documentation](https://zensical.org/docs/authoring/admonitions/)
+### Observações importantes
 
 !!! note
 
-    This is a **note** admonition. Use it to provide helpful information.
+    XML significa Extensible Markup Language. É uma linguagem de marcação utilizada para armazenar, organizar e transportar dados.
 
 !!! warning
 
-    This is a **warning** admonition. Be careful!
+    XML diferencia letras maiúsculas de minúsculas. Portanto, as tags de abertura e fechamento devem utilizar exatamente a mesma escrita.
 
-### Details
+!!! tip
 
-> Go to [documentation](https://zensical.org/docs/authoring/admonitions/#collapsible-blocks)
+    Utilize uma estrutura hierárquica organizada e mantenha os elementos XML corretamente aninhados.
 
-??? info "Click to expand for more info"
+### Exemplo de estrutura XML
 
-    This content is hidden until you click to expand it.
-    Great for FAQs or long explanations.
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<aluno>
+    <nome>Kerby</nome>
+    <curso>Analise e Desenvolvimento de Sistemas</curso>
+</aluno>
 
-## Code Blocks
+### Perguntas frequentes
 
-> Go to [documentation](https://zensical.org/docs/authoring/code-blocks/)
+??? question "O que é XML?"
 
-``` python hl_lines="2" title="Code blocks"
-def greet(name):
-    print(f"Hello, {name}!") # (1)!
+    XML é uma linguagem de marcação utilizada para estruturar, armazenar e transportar dados.
 
-greet("Python")
+??? question "Qual é a finalidade do XML?"
+
+    Sua finalidade é organizar informações em uma estrutura hierárquica que pode ser interpretada por diferentes sistemas.
+
+??? question "XML e HTML são a mesma coisa?"
+
+    Não. XML é utilizado para estruturar e transportar dados, enquanto HTML é utilizado para estruturar conteúdos de páginas web.
+```xml hl_lines="3" title="Exemplo de documento XML"
+<?xml version="1.0" encoding="UTF-8"?>
+<aluno>
+    <nome>Kerby</nome>
+    <curso>ADS</curso>
+</aluno>
 ```
 
-1.  > Go to [documentation](https://zensical.org/docs/authoring/code-blocks/#code-annotations)
+1. > Consulte a [documentação sobre anotações de código](https://zensical.org/docs/authoring/code-blocks/#code-annotations).
 
-    Code annotations allow to attach notes to lines of code.
+    As anotações de código permitem explicar partes específicas de um documento XML.
 
-Code can also be highlighted inline: `#!python print("Hello, Python!")`.
+O código também pode ser destacado diretamente no texto: `#!xml <aluno>Kerby</aluno>`.
 
-## Content tabs
+## Diagramas de estrutura XML
 
-> Go to [documentation](https://zensical.org/docs/authoring/content-tabs/)
+Os diagramas ajudam a visualizar a organização hierárquica dos elementos de um documento XML.
 
-=== "Python"
+> Consulte também a [documentação dos Diagramas](https://mermaid.js.org/intro/).
 
-    ``` python
-    print("Hello from Python!")
-    ```
+```mermaid
+flowchart TB
+    A(["Documento XML"]) --> B["Elemento raiz"]
 
-=== "Rust"
+    B --> C["Elemento filho"]
+    B --> D["Atributos"]
 
-    ``` rs
-    println!("Hello from Rust!");
-    ```
+    C --> E["Subelementos"]
+    C --> F["Conteúdo textual"]
 
-## Diagrams
+    E --> G["Dados estruturados"]
 
-> Go to [documentation](https://zensical.org/docs/authoring/diagrams/)
-
-``` mermaid
-graph LR
-  A[Start] --> B{Error?};
-  B -->|Yes| C[Hmm...];
-  C --> D[Debug];
-  D --> B;
-  B ---->|No| E[Yay!];
+    style A fill:#164e63,color:#fff,stroke:#164e63
+    style B fill:#0e7490,color:#fff,stroke:#0e7490
+    style C fill:#0891b2,color:#fff,stroke:#0891b2
+    style D fill:#0d9488,color:#fff,stroke:#0d9488
+    style E fill:#155e75,color:#fff,stroke:#155e75
+    style F fill:#155e75,color:#fff,stroke:#155e75
+    style G fill:#134e4a,color:#fff,stroke:#134e4a
 ```
 
-## Footnotes
+## Notas de rodapé
 
-> Go to [documentation](https://zensical.org/docs/authoring/footnotes/)
+O XML é uma linguagem de marcação utilizada para estruturar e transportar dados.[^1]
 
-Here's a sentence with a footnote.[^1]
+Um documento XML deve possuir um único elemento raiz, que envolve todos os demais elementos.[^2]
 
-Hover it, to see a tooltip.
+[^1]: XML significa Extensible Markup Language (Linguagem de Marcação Extensível).
 
-[^1]: This is the footnote.
+[^2]: O elemento raiz é o elemento principal da estrutura hierárquica do documento XML.
 
 
-## Formatting
+## Formatação de texto
 
-> Go to [documentation](https://zensical.org/docs/authoring/formatting/)
+A documentação XML utiliza diferentes recursos de formatação para destacar conceitos e informações importantes.
 
-- ==This was marked (highlight)==
-- ^^This was inserted (underline)^^
-- ~~This was deleted (strikethrough)~~
+- ==XML é uma linguagem de marcação.==
+- ^^Elementos XML devem ser corretamente aninhados.^^
+- ~~XML é uma linguagem de programação.~~
 - H~2~O
-- A^T^A
-- ++ctrl+alt+del++
+- XML^1.0^
+- ++Ctrl+S++
 
-## Icons, Emojis
+### Exemplos de utilização
 
-> Go to [documentation](https://zensical.org/docs/authoring/icons-emojis/)
+- **Destaque:** para conceitos importantes.
+- **Sublinhado:** para chamar atenção para determinadas informações.
+- **Tachado:** para demonstrar informações incorretas ou desatualizadas.
+- **Subscrito:** para fórmulas químicas.
+- **Sobrescrito:** para referências e expoentes.
+- **Teclas:** para apresentar atalhos de teclado.
 
-* :sparkles: `:sparkles:`
-* :rocket: `:rocket:`
-* :tada: `:tada:`
-* :memo: `:memo:`
-* :eyes: `:eyes:`
+## Ícones e emojis
 
-## Maths
+Os ícones e emojis podem ser utilizados para destacar informações e melhorar a identificação visual dos conteúdos.
 
-> Go to [documentation](https://zensical.org/docs/authoring/math/)
+- :file_folder: `:file_folder:` — Organização de arquivos.
+- :page_facing_up: `:page_facing_up:` — Documentos XML.
+- :computer: `:computer:` — Tecnologia.
+- :white_check_mark: `:white_check_mark:` — Validação concluída.
+- :warning: `:warning:` — Atenção e alertas.
+- :books: `:books:` — Materiais de estudo.
 
-$$
-\cos x=\sum_{k=0}^{\infty}\frac{(-1)^k}{(2k)!}x^{2k}
-$$
+## Expressões e fórmulas
 
-!!! warning "Needs configuration"
-    Note that MathJax is included via a `script` tag on this page and is not
-    configured in the generated default configuration to avoid including it
-    in a pages that do not need it. See the documentation for details on how
-    to configure it on all your pages if they are more Maths-heavy than these
-    simple starter pages.
+O XML também pode ser utilizado para representar dados matemáticos de maneira estruturada.
 
-<script id="MathJax-script" src="https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js"></script>
-<script>
-  window.MathJax = {
-    tex: {
-      inlineMath: [["\\(", "\\)"]],
-      displayMath: [["\\[", "\\]"]],
-      processEscapes: true,
-      processEnvironments: true
-    },
-    options: {
-      ignoreHtmlClass: ".*|",
-      processHtmlClass: "arithmatex"
-    }
-  };
+Por exemplo, uma expressão matemática pode ser armazenada em um documento XML:
 
-  document$.subscribe(() => {
-    MathJax.startup.output.clearCache()
-    MathJax.typesetClear()
-    MathJax.texReset()
-    MathJax.typesetPromise()
-  })
-</script>
+```xml title="expressao.xml"
+<?xml version="1.0" encoding="UTF-8"?>
+<expressao>
+    <operacao>adicao</operacao>
+    <valor1>10</valor1>
+    <valor2>20</valor2>
+    <resultado>30</resultado>
+</expressao>
+```
 
-## Task Lists
+## Lista de aprendizado XML
 
-> Go to [documentation](https://zensical.org/docs/authoring/lists/#using-task-lists)
+Acompanhe seu progresso durante o estudo da linguagem XML.
 
-* [x] Install Zensical
-* [x] Configure `zensical.toml`
-* [x] Write amazing documentation
-* [ ] Deploy anywhere
+- [x] Conhecer o conceito de XML.
+- [x] Entender a finalidade do XML.
+- [ ] Aprender a estrutura básica de um documento XML.
+- [ ] Conhecer elementos e atributos.
+- [ ] Aprender sobre namespaces.
+- [ ] Estudar DTD e XML Schema (XSD).
+- [ ] Aprender a validar documentos XML.
+- [ ] Desenvolver exemplos práticos.
 
-## Tooltips
+## Tooltips (Dicas informativas)
 
-> Go to [documentation](https://zensical.org/docs/authoring/tooltips/)
+Passe o mouse sobre os termos para visualizar suas descrições.
 
-[Hover me][example]
+[XML][xml-tip] é uma linguagem de marcação utilizada para estruturar dados.
 
-  [example]: https://example.com "I'm a tooltip!"
+[Elemento][elemento-tip] é uma unidade fundamental de um documento XML.
+
+[Atributo][atributo-tip] fornece informações adicionais sobre um elemento.
+
+  [xml-tip]: https://www.w3.org/XML/ "Extensible Markup Language"
+  [elemento-tip]: https://www.w3.org/TR/xml/ "Componente estrutural de um documento XML"
+  [atributo-tip]: https://www.w3.org/TR/xml/ "Informação adicional associada a um elemento"

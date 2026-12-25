@@ -1,6 +1,8 @@
 
+
+
 <!doctype html>
-<html lang="en" class="no-js">
+<html lang="pt" class="no-js">
   <head>
     
       <meta charset="utf-8">
@@ -14,30 +16,33 @@
       
       
       
-        <link rel="next" href="./introducao-go/">
+      
+      
+        <link rel="next" href="./markdown/">
       
       
         
       
       
       <link rel="icon" href="./assets/images/favicon.png">
-      <meta name="generator" content="zensical-0.0.41">
+      <meta name="generator" content="zensical-0.1.7">
     
     
       
-        <title>Get started - Documentation</title>
+        <title>Introdução ao XML - Documentação</title>
       
     
     
       
         
       
-      <link rel="stylesheet" href="./assets/stylesheets/modern/main.fba56155.min.css">
+      <link rel="stylesheet" href="./assets/stylesheets/modern/main.eb881c21.min.css">
       
         
           
         
-        <link rel="stylesheet" href="./assets/stylesheets/modern/palette.dfe2e883.min.css">
+        <link rel="stylesheet" href="./assets/stylesheets/modern/palette.b60ce83d.min.css">
+      
       
       
 
@@ -56,7 +61,7 @@
       
     
     
-    <script>__md_scope=new URL(".",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    <script>__md_scope=new URL(".",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce((e,t)=>(e<<5)-e+t.charCodeAt(0),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
     
       
 
@@ -77,14 +82,11 @@
     
     <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
     <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
-    <label class="md-overlay" for="__drawer" aria-label="Navigation"></label>
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
     <div data-md-component="skip">
-      
-        
-        <a href="#get-started" class="md-skip">
-          Skip to content
-        </a>
-      
+      <a href="#__skip" class="md-skip">
+        Pular para conteúdo
+      </a>
     </div>
     <div data-md-component="announce">
       
@@ -96,28 +98,29 @@
   
 
 <header class="md-header md-header--shadow" data-md-component="header">
-  <nav class="md-header__inner md-grid" aria-label="Header">
-    <a href="" title="Documentation" class="md-header__button md-logo" aria-label="Documentation" data-md-component="logo">
+  <nav class="md-header__inner md-grid" aria-label="Cabeçalho">
+    <a href="" title="Documentação" class="md-header__button md-logo" aria-label="Documentação" data-md-component="logo">
       
   
-  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 7v14M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 5v16M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg>
 
     </a>
-    <label class="md-header__button md-icon" for="__drawer" aria-label="Navigation">
+    <label class="md-header__button md-icon" for="__drawer">
       
       <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-menu" viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16"/></svg>
+      <span class="md-visually-hidden">Navegação</span>
     </label>
     <div class="md-header__title" data-md-component="header-title">
       <div class="md-header__ellipsis">
         <div class="md-header__topic">
           <span class="md-ellipsis">
-            Documentation
+            Documentação
           </span>
         </div>
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Get started
+              Introdução ao XML
             
           </span>
         </div>
@@ -130,7 +133,7 @@
     
     
     
-    <input class="md-option" data-md-color-media="none" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    <input class="md-option" data-md-color-media="None" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
     
       <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
         <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
@@ -140,7 +143,7 @@
     
     
     
-    <input class="md-option" data-md-color-media="none" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    <input class="md-option" data-md-color-media="None" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
     
       <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
         <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-moon" viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>
@@ -157,13 +160,14 @@
     
       
       
-        <label class="md-header__button md-icon" for="__search" aria-label="Search">
+        <label class="md-header__button md-icon" for="__search">
           
           <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
+          <span class="md-visually-hidden">Pesquisar</span>
         </label>
-        <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Pesquisar">
   <button type="button" class="md-search__button">
-    Search
+    Pesquisar
   </button>
 </div>
       
@@ -194,15 +198,15 @@
 
 
 
-<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+<nav class="md-nav md-nav--primary" aria-label="Navegação" data-md-level="0">
   <label class="md-nav__title" for="__drawer">
-    <a href="" title="Documentation" class="md-nav__button md-logo" aria-label="Documentation" data-md-component="logo">
+    <a href="" title="Documentação" class="md-nav__button md-logo" aria-label="Documentação" data-md-component="logo">
       
   
-  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 7v14M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 5v16M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg>
 
     </a>
-    Documentation
+    Documentação
   </label>
   
   <ul class="md-nav__list" data-md-scrollfix>
@@ -232,7 +236,7 @@
   <span class="md-ellipsis">
     
   
-  Get started
+  Introdução ao XML
 
     
   </span>
@@ -251,7 +255,7 @@
   <span class="md-ellipsis">
     
   
-  Get started
+  Introdução ao XML
 
     
   </span>
@@ -263,7 +267,7 @@
         
 
 
-<nav class="md-nav md-nav--secondary" aria-label="On this page">
+<nav class="md-nav md-nav--secondary" aria-label="Índice">
   
   
   
@@ -272,15 +276,15 @@
   
     <label class="md-nav__title" for="__toc">
       <span class="md-nav__icon md-icon"></span>
-      On this page
+      Índice
     </label>
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#commands" class="md-nav__link">
+  <a href="#conceitos-fundamentais" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Commands
+        Conceitos fundamentais
       </span>
     </span>
   </a>
@@ -288,22 +292,22 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#examples" class="md-nav__link">
+  <a href="#recursos-e-exemplos-de-xml" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Examples
+        Recursos e exemplos de XML
       </span>
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Examples">
+    <nav class="md-nav" aria-label="Recursos e exemplos de XML">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#admonitions" class="md-nav__link">
+  <a href="#observacoes-importantes" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Admonitions
+        Observações importantes
       </span>
     </span>
   </a>
@@ -311,10 +315,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#details" class="md-nav__link">
+  <a href="#exemplo-de-estrutura-xml" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Details
+        Exemplo de estrutura XML
       </span>
     </span>
   </a>
@@ -327,10 +331,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#code-blocks" class="md-nav__link">
+  <a href="#diagramas-de-estrutura-xml" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Code Blocks
+        Diagramas de estrutura XML
       </span>
     </span>
   </a>
@@ -338,10 +342,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#content-tabs" class="md-nav__link">
+  <a href="#notas-de-rodape" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Content tabs
+        Notas de rodapé
       </span>
     </span>
   </a>
@@ -349,10 +353,38 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#diagrams" class="md-nav__link">
+  <a href="#formatacao-de-texto" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Diagrams
+        Formatação de texto
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Formatação de texto">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#exemplos-de-utilizacao" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Exemplos de utilização
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#icones-e-emojis" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Ícones e emojis
       </span>
     </span>
   </a>
@@ -360,10 +392,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#footnotes" class="md-nav__link">
+  <a href="#expressoes-e-formulas" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Footnotes
+        Expressões e fórmulas
       </span>
     </span>
   </a>
@@ -371,10 +403,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#formatting" class="md-nav__link">
+  <a href="#lista-de-aprendizado-xml" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Formatting
+        Lista de aprendizado XML
       </span>
     </span>
   </a>
@@ -382,43 +414,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#icons-emojis" class="md-nav__link">
+  <a href="#tooltips-dicas-informativas" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Icons, Emojis
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#maths" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Maths
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#task-lists" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Task Lists
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#tooltips" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Tooltips
+        Tooltips (Dicas informativas)
       </span>
     </span>
   </a>
@@ -440,68 +439,16 @@
   
   
     <li class="md-nav__item">
-      <a href="./introducao-go/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-  Introdução ao Go
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="./markdown/" class="md-nav__link">
         
   
   
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M22.27 19.385H1.73A1.73 1.73 0 0 1 0 17.655V6.345a1.73 1.73 0 0 1 1.73-1.73h20.54A1.73 1.73 0 0 1 24 6.345v11.308a1.73 1.73 0 0 1-1.73 1.731zM5.769 15.923v-4.5l2.308 2.885 2.307-2.885v4.5h2.308V8.078h-2.308l-2.307 2.885-2.308-2.885H3.46v7.847zM21.232 12h-2.309V8.077h-2.307V12h-2.308l3.461 4.039z"/></svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><title>Markdown</title><path d="M22.27 19.385H1.73A1.73 1.73 0 0 1 0 17.655V6.345a1.73 1.73 0 0 1 1.73-1.73h20.54A1.73 1.73 0 0 1 24 6.345v11.308a1.73 1.73 0 0 1-1.73 1.731zM5.769 15.923v-4.5l2.308 2.885 2.307-2.885v4.5h2.308V8.078h-2.308l-2.307 2.885-2.308-2.885H3.46v7.847zM21.232 12h-2.309V8.077h-2.307V12h-2.308l3.461 4.039z"/></svg>
   
   <span class="md-ellipsis">
     
   
   Markdown in 5min
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="./sintaxe-variaveis/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-  Sintaxe Básica e Variáveis em Go
 
     
   </span>
@@ -540,7 +487,7 @@
                     
 
 
-<nav class="md-nav md-nav--secondary" aria-label="On this page">
+<nav class="md-nav md-nav--secondary" aria-label="Índice">
   
   
   
@@ -549,15 +496,15 @@
   
     <label class="md-nav__title" for="__toc">
       <span class="md-nav__icon md-icon"></span>
-      On this page
+      Índice
     </label>
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#commands" class="md-nav__link">
+  <a href="#conceitos-fundamentais" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Commands
+        Conceitos fundamentais
       </span>
     </span>
   </a>
@@ -565,22 +512,22 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#examples" class="md-nav__link">
+  <a href="#recursos-e-exemplos-de-xml" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Examples
+        Recursos e exemplos de XML
       </span>
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Examples">
+    <nav class="md-nav" aria-label="Recursos e exemplos de XML">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#admonitions" class="md-nav__link">
+  <a href="#observacoes-importantes" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Admonitions
+        Observações importantes
       </span>
     </span>
   </a>
@@ -588,10 +535,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#details" class="md-nav__link">
+  <a href="#exemplo-de-estrutura-xml" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Details
+        Exemplo de estrutura XML
       </span>
     </span>
   </a>
@@ -604,10 +551,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#code-blocks" class="md-nav__link">
+  <a href="#diagramas-de-estrutura-xml" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Code Blocks
+        Diagramas de estrutura XML
       </span>
     </span>
   </a>
@@ -615,10 +562,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#content-tabs" class="md-nav__link">
+  <a href="#notas-de-rodape" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Content tabs
+        Notas de rodapé
       </span>
     </span>
   </a>
@@ -626,10 +573,38 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#diagrams" class="md-nav__link">
+  <a href="#formatacao-de-texto" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Diagrams
+        Formatação de texto
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Formatação de texto">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#exemplos-de-utilizacao" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Exemplos de utilização
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#icones-e-emojis" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Ícones e emojis
       </span>
     </span>
   </a>
@@ -637,10 +612,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#footnotes" class="md-nav__link">
+  <a href="#expressoes-e-formulas" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Footnotes
+        Expressões e fórmulas
       </span>
     </span>
   </a>
@@ -648,10 +623,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#formatting" class="md-nav__link">
+  <a href="#lista-de-aprendizado-xml" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Formatting
+        Lista de aprendizado XML
       </span>
     </span>
   </a>
@@ -659,43 +634,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#icons-emojis" class="md-nav__link">
+  <a href="#tooltips-dicas-informativas" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Icons, Emojis
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#maths" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Maths
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#task-lists" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Task Lists
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#tooltips" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Tooltips
+        Tooltips (Dicas informativas)
       </span>
     </span>
   </a>
@@ -722,170 +664,161 @@
 
               
               <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
                 
                   
 
-<h1 id="get-started">Get started<a class="headerlink" href="#get-started" title="Permanent link">&para;</a></h1>
-<p>For full documentation visit <a href="https://zensical.org/docs/">zensical.org</a>.</p>
-<h2 id="commands">Commands<a class="headerlink" href="#commands" title="Permanent link">&para;</a></h2>
+
+<h1 id="introducao-ao-xml">Introdução ao XML<a class="headerlink" href="#introducao-ao-xml" title="Permanent link">&para;</a></h1>
+<p>Para consultar a documentação oficial e completa do XML, acesse o site do <a href="https://www.w3.org/XML/">W3C</a>.</p>
+<h2 id="conceitos-fundamentais">Conceitos fundamentais<a class="headerlink" href="#conceitos-fundamentais" title="Permanent link">&para;</a></h2>
 <ul>
-<li><a href="https://zensical.org/docs/usage/new/"><code>zensical new</code></a> - Create a new project</li>
-<li><a href="https://zensical.org/docs/usage/preview/"><code>zensical serve</code></a> - Start local web server</li>
-<li><a href="https://zensical.org/docs/usage/build/"><code>zensical build</code></a> - Build your site</li>
+<li><strong>O que é XML?</strong> — Entenda o conceito e a finalidade do XML.</li>
+<li><strong>Estrutura XML</strong> — Conheça a organização de um documento XML.</li>
+<li><strong>Elementos e atributos</strong> — Aprenda a criar e organizar informações.</li>
+<li><strong>Validação XML</strong> — Entenda como verificar a estrutura de documentos.</li>
 </ul>
-<h2 id="examples">Examples<a class="headerlink" href="#examples" title="Permanent link">&para;</a></h2>
-<h3 id="admonitions">Admonitions<a class="headerlink" href="#admonitions" title="Permanent link">&para;</a></h3>
-<blockquote>
-<p>Go to <a href="https://zensical.org/docs/authoring/admonitions/">documentation</a></p>
-</blockquote>
+<h2 id="recursos-e-exemplos-de-xml">Recursos e exemplos de XML<a class="headerlink" href="#recursos-e-exemplos-de-xml" title="Permanent link">&para;</a></h2>
+<h3 id="observacoes-importantes">Observações importantes<a class="headerlink" href="#observacoes-importantes" title="Permanent link">&para;</a></h3>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
-<p>This is a <strong>note</strong> admonition. Use it to provide helpful information.</p>
+<p>XML significa Extensible Markup Language. É uma linguagem de marcação utilizada para armazenar, organizar e transportar dados.</p>
 </div>
 <div class="admonition warning">
 <p class="admonition-title">Warning</p>
-<p>This is a <strong>warning</strong> admonition. Be careful!</p>
+<p>XML diferencia letras maiúsculas de minúsculas. Portanto, as tags de abertura e fechamento devem utilizar exatamente a mesma escrita.</p>
 </div>
-<h3 id="details">Details<a class="headerlink" href="#details" title="Permanent link">&para;</a></h3>
-<blockquote>
-<p>Go to <a href="https://zensical.org/docs/authoring/admonitions/#collapsible-blocks">documentation</a></p>
-</blockquote>
-<details class="info">
-<summary>Click to expand for more info</summary>
-<p>This content is hidden until you click to expand it.
-Great for FAQs or long explanations.</p>
-</details>
-<h2 id="code-blocks">Code Blocks<a class="headerlink" href="#code-blocks" title="Permanent link">&para;</a></h2>
-<blockquote>
-<p>Go to <a href="https://zensical.org/docs/authoring/code-blocks/">documentation</a></p>
-</blockquote>
-<div class="language-python highlight"><span class="filename">Code blocks</span><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="k">def</span><span class="w"> </span><span class="nf">greet</span><span class="p">(</span><span class="n">name</span><span class="p">):</span>
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="hll">    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Hello, </span><span class="si">{</span><span class="n">name</span><span class="si">}</span><span class="s2">!&quot;</span><span class="p">)</span> <span class="c1"># (1)!</span>
-</span></span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>
-</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="n">greet</span><span class="p">(</span><span class="s2">&quot;Python&quot;</span><span class="p">)</span>
+<div class="admonition tip">
+<p class="admonition-title">Tip</p>
+<p>Utilize uma estrutura hierárquica organizada e mantenha os elementos XML corretamente aninhados.</p>
+</div>
+<h3 id="exemplo-de-estrutura-xml">Exemplo de estrutura XML<a class="headerlink" href="#exemplo-de-estrutura-xml" title="Permanent link">&para;</a></h3>
+<div class="language-xml highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="cp">&lt;?xml version="1.0" encoding="UTF-8"?&gt;</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="nt">&lt;aluno&gt;</span>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="w">    </span><span class="nt">&lt;nome&gt;</span>Kerby<span class="nt">&lt;/nome&gt;</span>
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="w">    </span><span class="nt">&lt;curso&gt;</span>Analise<span class="w"> </span>e<span class="w"> </span>Desenvolvimento<span class="w"> </span>de<span class="w"> </span>Sistemas<span class="nt">&lt;/curso&gt;</span>
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="nt">&lt;/aluno&gt;</span>
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>###<span class="w"> </span>Perguntas<span class="w"> </span>frequentes
+</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>
+</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>???<span class="w"> </span>question<span class="w"> </span>"O<span class="w"> </span>que<span class="w"> </span>é<span class="w"> </span>XML?"
+</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>
+</span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a><span class="w">    </span>XML<span class="w"> </span>é<span class="w"> </span>uma<span class="w"> </span>linguagem<span class="w"> </span>de<span class="w"> </span>marcação<span class="w"> </span>utilizada<span class="w"> </span>para<span class="w"> </span>estruturar,<span class="w"> </span>armazenar<span class="w"> </span>e<span class="w"> </span>transportar<span class="w"> </span>dados.
+</span><span id="__span-0-12"><a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a>
+</span><span id="__span-0-13"><a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a>???<span class="w"> </span>question<span class="w"> </span>"Qual<span class="w"> </span>é<span class="w"> </span>a<span class="w"> </span>finalidade<span class="w"> </span>do<span class="w"> </span>XML?"
+</span><span id="__span-0-14"><a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a>
+</span><span id="__span-0-15"><a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a><span class="w">    </span>Sua<span class="w"> </span>finalidade<span class="w"> </span>é<span class="w"> </span>organizar<span class="w"> </span>informações<span class="w"> </span>em<span class="w"> </span>uma<span class="w"> </span>estrutura<span class="w"> </span>hierárquica<span class="w"> </span>que<span class="w"> </span>pode<span class="w"> </span>ser<span class="w"> </span>interpretada<span class="w"> </span>por<span class="w"> </span>diferentes<span class="w"> </span>sistemas.
+</span><span id="__span-0-16"><a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a>
+</span><span id="__span-0-17"><a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a>???<span class="w"> </span>question<span class="w"> </span>"XML<span class="w"> </span>e<span class="w"> </span>HTML<span class="w"> </span>são<span class="w"> </span>a<span class="w"> </span>mesma<span class="w"> </span>coisa?"
+</span><span id="__span-0-18"><a id="__codelineno-0-18" name="__codelineno-0-18" href="#__codelineno-0-18"></a>
+</span><span id="__span-0-19"><a id="__codelineno-0-19" name="__codelineno-0-19" href="#__codelineno-0-19"></a><span class="w">    </span>Não.<span class="w"> </span>XML<span class="w"> </span>é<span class="w"> </span>utilizado<span class="w"> </span>para<span class="w"> </span>estruturar<span class="w"> </span>e<span class="w"> </span>transportar<span class="w"> </span>dados,<span class="w"> </span>enquanto<span class="w"> </span>HTML<span class="w"> </span>é<span class="w"> </span>utilizado<span class="w"> </span>para<span class="w"> </span>estruturar<span class="w"> </span>conteúdos<span class="w"> </span>de<span class="w"> </span>páginas<span class="w"> </span>web.
+</span><span id="__span-0-20"><a id="__codelineno-0-20" name="__codelineno-0-20" href="#__codelineno-0-20"></a>```xml<span class="w"> </span>hl_lines="3"<span class="w"> </span>title="Exemplo<span class="w"> </span>de<span class="w"> </span>documento<span class="w"> </span>XML"
+</span><span id="__span-0-21"><a id="__codelineno-0-21" name="__codelineno-0-21" href="#__codelineno-0-21"></a><span class="cp">&lt;?xml version="1.0" encoding="UTF-8"?&gt;</span>
+</span><span id="__span-0-22"><a id="__codelineno-0-22" name="__codelineno-0-22" href="#__codelineno-0-22"></a><span class="nt">&lt;aluno&gt;</span>
+</span><span id="__span-0-23"><a id="__codelineno-0-23" name="__codelineno-0-23" href="#__codelineno-0-23"></a><span class="w">    </span><span class="nt">&lt;nome&gt;</span>Kerby<span class="nt">&lt;/nome&gt;</span>
+</span><span id="__span-0-24"><a id="__codelineno-0-24" name="__codelineno-0-24" href="#__codelineno-0-24"></a><span class="w">    </span><span class="nt">&lt;curso&gt;</span>ADS<span class="nt">&lt;/curso&gt;</span>
+</span><span id="__span-0-25"><a id="__codelineno-0-25" name="__codelineno-0-25" href="#__codelineno-0-25"></a><span class="nt">&lt;/aluno&gt;</span>
 </span></code></pre></div>
 <ol>
 <li>
 <blockquote>
-<p>Go to <a href="https://zensical.org/docs/authoring/code-blocks/#code-annotations">documentation</a></p>
+<p>Consulte a <a href="https://zensical.org/docs/authoring/code-blocks/#code-annotations">documentação sobre anotações de código</a>.</p>
 </blockquote>
-<p>Code annotations allow to attach notes to lines of code.</p>
+<p>As anotações de código permitem explicar partes específicas de um documento XML.</p>
 </li>
 </ol>
-<p>Code can also be highlighted inline: <code class="language-python highlight"><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Hello, Python!&quot;</span><span class="p">)</span></code>.</p>
-<h2 id="content-tabs">Content tabs<a class="headerlink" href="#content-tabs" title="Permanent link">&para;</a></h2>
+<p>O código também pode ser destacado diretamente no texto: <code class="language-xml highlight"><span class="nt">&lt;aluno&gt;</span>Kerby<span class="nt">&lt;/aluno&gt;</span></code>.</p>
+<h2 id="diagramas-de-estrutura-xml">Diagramas de estrutura XML<a class="headerlink" href="#diagramas-de-estrutura-xml" title="Permanent link">&para;</a></h2>
+<p>Os diagramas ajudam a visualizar a organização hierárquica dos elementos de um documento XML.</p>
 <blockquote>
-<p>Go to <a href="https://zensical.org/docs/authoring/content-tabs/">documentation</a></p>
+<p>Consulte também a <a href="https://mermaid.js.org/intro/">documentação dos Diagramas</a>.</p>
 </blockquote>
-<div class="tabbed-set tabbed-alternate" data-tabs="1:2"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio" /><input id="__tabbed_1_2" name="__tabbed_1" type="radio" /><div class="tabbed-labels"><label for="__tabbed_1_1">Python</label><label for="__tabbed_1_2">Rust</label></div>
-<div class="tabbed-content">
-<div class="tabbed-block">
-<div class="language-python highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Hello from Python!&quot;</span><span class="p">)</span>
-</span></code></pre></div>
-</div>
-<div class="tabbed-block">
-<div class="language-rs highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="fm">println!</span><span class="p">(</span><span class="s">&quot;Hello from Rust!&quot;</span><span class="p">);</span>
-</span></code></pre></div>
-</div>
-</div>
-</div>
-<h2 id="diagrams">Diagrams<a class="headerlink" href="#diagrams" title="Permanent link">&para;</a></h2>
-<blockquote>
-<p>Go to <a href="https://zensical.org/docs/authoring/diagrams/">documentation</a></p>
-</blockquote>
-<pre class="mermaid"><code>graph LR
-  A[Start] --&gt; B{Error?};
-  B --&gt;|Yes| C[Hmm...];
-  C --&gt; D[Debug];
-  D --&gt; B;
-  B ----&gt;|No| E[Yay!];</code></pre>
-<h2 id="footnotes">Footnotes<a class="headerlink" href="#footnotes" title="Permanent link">&para;</a></h2>
-<blockquote>
-<p>Go to <a href="https://zensical.org/docs/authoring/footnotes/">documentation</a></p>
-</blockquote>
-<p>Here's a sentence with a footnote.<sup id="fnref:1"><a class="footnote-ref" href="#fn:1">1</a></sup></p>
-<p>Hover it, to see a tooltip.</p>
-<h2 id="formatting">Formatting<a class="headerlink" href="#formatting" title="Permanent link">&para;</a></h2>
-<blockquote>
-<p>Go to <a href="https://zensical.org/docs/authoring/formatting/">documentation</a></p>
-</blockquote>
+<pre class="mermaid"><code>flowchart TB
+    A(["Documento XML"]) --&gt; B["Elemento raiz"]
+
+    B --&gt; C["Elemento filho"]
+    B --&gt; D["Atributos"]
+
+    C --&gt; E["Subelementos"]
+    C --&gt; F["Conteúdo textual"]
+
+    E --&gt; G["Dados estruturados"]
+
+    style A fill:#164e63,color:#fff,stroke:#164e63
+    style B fill:#0e7490,color:#fff,stroke:#0e7490
+    style C fill:#0891b2,color:#fff,stroke:#0891b2
+    style D fill:#0d9488,color:#fff,stroke:#0d9488
+    style E fill:#155e75,color:#fff,stroke:#155e75
+    style F fill:#155e75,color:#fff,stroke:#155e75
+    style G fill:#134e4a,color:#fff,stroke:#134e4a</code></pre>
+<h2 id="notas-de-rodape">Notas de rodapé<a class="headerlink" href="#notas-de-rodape" title="Permanent link">&para;</a></h2>
+<p>O XML é uma linguagem de marcação utilizada para estruturar e transportar dados.<sup id="fnref:1"><a class="footnote-ref" href="#fn:1">1</a></sup></p>
+<p>Um documento XML deve possuir um único elemento raiz, que envolve todos os demais elementos.<sup id="fnref:2"><a class="footnote-ref" href="#fn:2">2</a></sup></p>
+<h2 id="formatacao-de-texto">Formatação de texto<a class="headerlink" href="#formatacao-de-texto" title="Permanent link">&para;</a></h2>
+<p>A documentação XML utiliza diferentes recursos de formatação para destacar conceitos e informações importantes.</p>
 <ul>
-<li><mark>This was marked (highlight)</mark></li>
-<li><ins>This was inserted (underline)</ins></li>
-<li><del>This was deleted (strikethrough)</del></li>
+<li><mark>XML é uma linguagem de marcação.</mark></li>
+<li><ins>Elementos XML devem ser corretamente aninhados.</ins></li>
+<li><del>XML é uma linguagem de programação.</del></li>
 <li>H<sub>2</sub>O</li>
-<li>A<sup>T</sup>A</li>
-<li><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-alt">Alt</kbd><span>+</span><kbd class="key-delete">Del</kbd></span></li>
+<li>XML<sup>1.0</sup></li>
+<li>++Ctrl+S++</li>
 </ul>
-<h2 id="icons-emojis">Icons, Emojis<a class="headerlink" href="#icons-emojis" title="Permanent link">&para;</a></h2>
-<blockquote>
-<p>Go to <a href="https://zensical.org/docs/authoring/icons-emojis/">documentation</a></p>
-</blockquote>
+<h3 id="exemplos-de-utilizacao">Exemplos de utilização<a class="headerlink" href="#exemplos-de-utilizacao" title="Permanent link">&para;</a></h3>
 <ul>
-<li><img alt="✨" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2728.svg" title=":sparkles:" /> <code>:sparkles:</code></li>
-<li><img alt="🚀" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/1f680.svg" title=":rocket:" /> <code>:rocket:</code></li>
-<li><img alt="🎉" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/1f389.svg" title=":tada:" /> <code>:tada:</code></li>
-<li><img alt="📝" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/1f4dd.svg" title=":memo:" /> <code>:memo:</code></li>
-<li><img alt="👀" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/1f440.svg" title=":eyes:" /> <code>:eyes:</code></li>
+<li><strong>Destaque:</strong> para conceitos importantes.</li>
+<li><strong>Sublinhado:</strong> para chamar atenção para determinadas informações.</li>
+<li><strong>Tachado:</strong> para demonstrar informações incorretas ou desatualizadas.</li>
+<li><strong>Subscrito:</strong> para fórmulas químicas.</li>
+<li><strong>Sobrescrito:</strong> para referências e expoentes.</li>
+<li><strong>Teclas:</strong> para apresentar atalhos de teclado.</li>
 </ul>
-<h2 id="maths">Maths<a class="headerlink" href="#maths" title="Permanent link">&para;</a></h2>
-<blockquote>
-<p>Go to <a href="https://zensical.org/docs/authoring/math/">documentation</a></p>
-</blockquote>
-<div class="arithmatex">\[
-\cos x=\sum_{k=0}^{\infty}\frac{(-1)^k}{(2k)!}x^{2k}
-\]</div>
-<div class="admonition warning">
-<p class="admonition-title">Needs configuration</p>
-<p>Note that MathJax is included via a <code>script</code> tag on this page and is not
-configured in the generated default configuration to avoid including it
-in a pages that do not need it. See the documentation for details on how
-to configure it on all your pages if they are more Maths-heavy than these
-simple starter pages.</p>
-</div>
-<script id="MathJax-script" src="https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js"></script>
-<script>
-  window.MathJax = {
-    tex: {
-      inlineMath: [["\\(", "\\)"]],
-      displayMath: [["\\[", "\\]"]],
-      processEscapes: true,
-      processEnvironments: true
-    },
-    options: {
-      ignoreHtmlClass: ".*|",
-      processHtmlClass: "arithmatex"
-    }
-  };
-
-  document$.subscribe(() => {
-    MathJax.startup.output.clearCache()
-    MathJax.typesetClear()
-    MathJax.texReset()
-    MathJax.typesetPromise()
-  })
-</script>
-
-<h2 id="task-lists">Task Lists<a class="headerlink" href="#task-lists" title="Permanent link">&para;</a></h2>
-<blockquote>
-<p>Go to <a href="https://zensical.org/docs/authoring/lists/#using-task-lists">documentation</a></p>
-</blockquote>
+<h2 id="icones-e-emojis">Ícones e emojis<a class="headerlink" href="#icones-e-emojis" title="Permanent link">&para;</a></h2>
+<p>Os ícones e emojis podem ser utilizados para destacar informações e melhorar a identificação visual dos conteúdos.</p>
+<ul>
+<li><img alt="📁" aria-hidden="true" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/1f4c1.svg" title=":file_folder:" /> <code>:file_folder:</code> — Organização de arquivos.</li>
+<li><img alt="📄" aria-hidden="true" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/1f4c4.svg" title=":page_facing_up:" /> <code>:page_facing_up:</code> — Documentos XML.</li>
+<li><img alt="💻" aria-hidden="true" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/1f4bb.svg" title=":computer:" /> <code>:computer:</code> — Tecnologia.</li>
+<li><img alt="✅" aria-hidden="true" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /> <code>:white_check_mark:</code> — Validação concluída.</li>
+<li><img alt="⚠" aria-hidden="true" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/26a0.svg" title=":warning:" /> <code>:warning:</code> — Atenção e alertas.</li>
+<li><img alt="📚" aria-hidden="true" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/1f4da.svg" title=":books:" /> <code>:books:</code> — Materiais de estudo.</li>
+</ul>
+<h2 id="expressoes-e-formulas">Expressões e fórmulas<a class="headerlink" href="#expressoes-e-formulas" title="Permanent link">&para;</a></h2>
+<p>O XML também pode ser utilizado para representar dados matemáticos de maneira estruturada.</p>
+<p>Por exemplo, uma expressão matemática pode ser armazenada em um documento XML:</p>
+<div class="language-xml highlight"><span class="filename">expressao.xml</span><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="cp">&lt;?xml version="1.0" encoding="UTF-8"?&gt;</span>
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="nt">&lt;expressao&gt;</span>
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="w">    </span><span class="nt">&lt;operacao&gt;</span>adicao<span class="nt">&lt;/operacao&gt;</span>
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="w">    </span><span class="nt">&lt;valor1&gt;</span>10<span class="nt">&lt;/valor1&gt;</span>
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="w">    </span><span class="nt">&lt;valor2&gt;</span>20<span class="nt">&lt;/valor2&gt;</span>
+</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a><span class="w">    </span><span class="nt">&lt;resultado&gt;</span>30<span class="nt">&lt;/resultado&gt;</span>
+</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a><span class="nt">&lt;/expressao&gt;</span>
+</span></code></pre></div>
+<h2 id="lista-de-aprendizado-xml">Lista de aprendizado XML<a class="headerlink" href="#lista-de-aprendizado-xml" title="Permanent link">&para;</a></h2>
+<p>Acompanhe seu progresso durante o estudo da linguagem XML.</p>
 <ul class="task-list">
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled checked/><span class="task-list-indicator"></span></label> Install Zensical</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled checked/><span class="task-list-indicator"></span></label> Configure <code>zensical.toml</code></li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled checked/><span class="task-list-indicator"></span></label> Write amazing documentation</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Deploy anywhere</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled checked/><span class="task-list-indicator"></span></label> Conhecer o conceito de XML.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled checked/><span class="task-list-indicator"></span></label> Entender a finalidade do XML.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Aprender a estrutura básica de um documento XML.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Conhecer elementos e atributos.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Aprender sobre namespaces.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Estudar DTD e XML Schema (XSD).</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Aprender a validar documentos XML.</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Desenvolver exemplos práticos.</li>
 </ul>
-<h2 id="tooltips">Tooltips<a class="headerlink" href="#tooltips" title="Permanent link">&para;</a></h2>
-<blockquote>
-<p>Go to <a href="https://zensical.org/docs/authoring/tooltips/">documentation</a></p>
-</blockquote>
-<p><a href="https://example.com" title="I'm a tooltip!">Hover me</a></p>
+<h2 id="tooltips-dicas-informativas">Tooltips (Dicas informativas)<a class="headerlink" href="#tooltips-dicas-informativas" title="Permanent link">&para;</a></h2>
+<p>Passe o mouse sobre os termos para visualizar suas descrições.</p>
+<p><a href="https://www.w3.org/XML/" title="Extensible Markup Language">XML</a> é uma linguagem de marcação utilizada para estruturar dados.</p>
+<p><a href="https://www.w3.org/TR/xml/" title="Componente estrutural de um documento XML">Elemento</a> é uma unidade fundamental de um documento XML.</p>
+<p><a href="https://www.w3.org/TR/xml/" title="Informação adicional associada a um elemento">Atributo</a> fornece informações adicionais sobre um elemento.</p>
 <div class="footnote">
 <hr />
 <ol>
 <li id="fn:1">
-<p>This is the footnote.&#160;<a class="footnote-backref" href="#fnref:1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+<p>XML significa Extensible Markup Language (Linguagem de Marcação Extensível).&#160;<a class="footnote-backref" href="#fnref:1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:2">
+<p>O elemento raiz é o elemento principal da estrutura hierárquica do documento XML.&#160;<a class="footnote-backref" href="#fnref:2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
 </li>
 </ol>
 </div>
@@ -919,7 +852,7 @@ simple starter pages.</p>
           <button type="button" class="md-top md-icon" data-md-component="top" hidden>
   
   <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-circle-arrow-up" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m16 12-4-4-4 4M12 16V8"/></svg>
-  Back to top
+  Voltar para o topo
 </button>
         
       </main>
@@ -928,17 +861,17 @@ simple starter pages.</p>
   
     
       
-      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+      <nav class="md-footer__inner md-grid" aria-label="Rodapé" >
         
         
           
-          <a href="./introducao-go/" class="md-footer__link md-footer__link--next" aria-label="Next: Introdução ao Go">
+          <a href="./markdown/" class="md-footer__link md-footer__link--next" aria-label="Próximo: Markdown in 5min">
             <div class="md-footer__title">
               <span class="md-footer__direction">
-                Next
+                Próximo
               </span>
               <div class="md-ellipsis">
-                Introdução ao Go
+                Markdown in 5min
               </div>
             </div>
             <div class="md-footer__button md-icon">
@@ -955,7 +888,7 @@ simple starter pages.</p>
       <div class="md-copyright">
   
     <div class="md-copyright__highlight">
-      Copyright &copy; 2026 The authors
+      Copyright &copy; 2026 Kerby Charles
 
     </div>
   
@@ -972,7 +905,7 @@ simple starter pages.</p>
 </footer>
       
     </div>
-    <div class="md-dialog" data-md-component="dialog">
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
       <div class="md-dialog__inner md-typeset"></div>
     </div>
     
@@ -980,10 +913,15 @@ simple starter pages.</p>
     
       
       
-      <script id="__config" type="application/json">{"annotate":null,"base":".","features":["announce.dismiss","content.code.annotate","content.code.copy","content.code.select","content.footnote.tooltips","content.tabs.link","content.tooltips","navigation.footer","navigation.indexes","navigation.instant","navigation.instant.prefetch","navigation.path","navigation.sections","navigation.top","navigation.tracking","search.highlight"],"search":"./assets/javascripts/workers/search.e2d2d235.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":".","features":["announce.dismiss","content.code.annotate","content.code.copy","content.code.select","content.footnote.tooltips","content.tabs.link","content.tooltips","navigation.footer","navigation.indexes","navigation.instant","navigation.instant.prefetch","navigation.path","navigation.sections","navigation.top","navigation.tracking","search.highlight"],"redirect":null,"search":"./assets/javascripts/workers/search.719e0d91.min.js","tags":null,"translations":{"clipboard.copied":"Copiado para área de transferência","clipboard.copy":"Copiar para área de transferência","clipboard.error":"Could not copy to clipboard","search.result.more.one":"mais 1 nesta página","search.result.more.other":"# mais nesta página","search.result.none":"Nenhum documento encontrado","search.result.one":"1 documento encontrado","search.result.other":"# documentos encontrados","search.result.placeholder":"Digite para iniciar a busca","search.result.term.missing":"Ausente","select.version":"Selecione a versão"},"version":null}</script>
     
     
-      <script src="./assets/javascripts/bundle.dbc0afdc.min.js"></script>
+      <script src="./assets/javascripts/bundle.40ef154a.min.js"></script>
+      
       
     
   </body>
